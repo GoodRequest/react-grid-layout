@@ -68,7 +68,7 @@
     "flow-bin": "^0.158.0",
     "husky": "^7.0.2",
     "imports-loader": "^3.0.0",
-    "jest": "^27.0.6",
+    "jest": "^30.4.2",
     "lint-staged": "^11.1.2",
     "lodash": "^4.17.21",
     "opener": "^1.5.2",
